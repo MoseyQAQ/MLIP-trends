@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-11-29T10:05:04.755733",
+    "generated_at": "2026-12-06T10:08:13.231829",
     "total_papers": 65,
     "fetched": 64,
     "cached": 0,
@@ -131,7 +131,7 @@
         "arXiv": "https://doi.org/10.48550/arXiv.2101.03164",
         "GitHub": "https://github.com/mir-group/nequip"
       },
-      "cited_by_count": 3233,
+      "cited_by_count": 3298,
       "citation_history": [
         {
           "year": 2019,
@@ -143,26 +143,26 @@
         },
         {
           "year": 2022,
-          "citations": 125
+          "citations": 127
         },
         {
           "year": 2023,
-          "citations": 356
+          "citations": 357
         },
         {
           "year": 2024,
-          "citations": 541
+          "citations": 544
         },
         {
           "year": 2025,
-          "citations": 842
+          "citations": 845
         },
         {
           "year": 2026,
-          "citations": 1344
+          "citations": 1400
         }
       ],
-      "last_updated": "2026-11-29T10:04:48.799863"
+      "last_updated": "2026-12-06T10:07:57.669071"
     },
     {
       "paper_id": "DeepMD-kit-v1",
@@ -184,7 +184,7 @@
         "arXiv": "https://arxiv.org/abs/1712.03641",
         "GitHub": "https://github.com/deepmodeling/deepmd-kit"
       },
-      "cited_by_count": 2507,
+      "cited_by_count": 2530,
       "citation_history": [
         {
           "year": 2018,
@@ -204,15 +204,15 @@
         },
         {
           "year": 2022,
-          "citations": 178
+          "citations": 177
         },
         {
           "year": 2023,
-          "citations": 330
+          "citations": 331
         },
         {
           "year": 2024,
-          "citations": 468
+          "citations": 469
         },
         {
           "year": 2025,
@@ -220,10 +220,10 @@
         },
         {
           "year": 2026,
-          "citations": 696
+          "citations": 718
         }
       ],
-      "last_updated": "2026-11-29T10:05:03.464242"
+      "last_updated": "2026-12-06T10:08:11.977602"
     },
     {
       "paper_id": "CHGNET-0",
@@ -248,11 +248,11 @@
         "arXiv": "https://arxiv.org/abs/2302.14231",
         "GitHub": "https://github.com/CederGroupHub/chgnet"
       },
-      "cited_by_count": 1642,
+      "cited_by_count": 1688,
       "citation_history": [
         {
           "year": 2023,
-          "citations": 16
+          "citations": 17
         },
         {
           "year": 2024,
@@ -260,14 +260,14 @@
         },
         {
           "year": 2025,
-          "citations": 495
+          "citations": 493
         },
         {
           "year": 2026,
-          "citations": 940
+          "citations": 987
         }
       ],
-      "last_updated": "2026-11-29T10:04:51.501639"
+      "last_updated": "2026-12-06T10:08:00.640075"
     },
     {
       "paper_id": "CHGNET-0",
@@ -292,11 +292,11 @@
         "arXiv": "https://arxiv.org/abs/2302.14231",
         "GitHub": "https://github.com/CederGroupHub/chgnet"
       },
-      "cited_by_count": 1642,
+      "cited_by_count": 1688,
       "citation_history": [
         {
           "year": 2023,
-          "citations": 16
+          "citations": 17
         },
         {
           "year": 2024,
@@ -304,14 +304,14 @@
         },
         {
           "year": 2025,
-          "citations": 495
+          "citations": 493
         },
         {
           "year": 2026,
-          "citations": 940
+          "citations": 987
         }
       ],
-      "last_updated": "2026-11-29T10:05:00.276215"
+      "last_updated": "2026-12-06T10:08:08.934893"
     },
     {
       "paper_id": "M3GNET-0",
@@ -331,7 +331,7 @@
         "arXiv": "https://arxiv.org/abs/2202.02450",
         "GitHub": "https://github.com/materialyzeai/matgl"
       },
-      "cited_by_count": 1530,
+      "cited_by_count": 1576,
       "citation_history": [
         {
           "year": 2022,
@@ -339,11 +339,11 @@
         },
         {
           "year": 2023,
-          "citations": 79
+          "citations": 80
         },
         {
           "year": 2024,
-          "citations": 280
+          "citations": 284
         },
         {
           "year": 2025,
@@ -351,10 +351,10 @@
         },
         {
           "year": 2026,
-          "citations": 710
+          "citations": 751
         }
       ],
-      "last_updated": "2026-11-29T10:04:51.760013"
+      "last_updated": "2026-12-06T10:08:00.912355"
     },
     {
       "paper_id": "M3GNET-0",
@@ -374,7 +374,7 @@
         "arXiv": "https://arxiv.org/abs/2202.02450",
         "GitHub": "https://github.com/materialyzeai/matgl"
       },
-      "cited_by_count": 1530,
+      "cited_by_count": 1576,
       "citation_history": [
         {
           "year": 2022,
@@ -382,11 +382,11 @@
         },
         {
           "year": 2023,
-          "citations": 79
+          "citations": 80
         },
         {
           "year": 2024,
-          "citations": 280
+          "citations": 284
         },
         {
           "year": 2025,
@@ -394,10 +394,10 @@
         },
         {
           "year": 2026,
-          "citations": 710
+          "citations": 751
         }
       ],
-      "last_updated": "2026-11-29T10:05:00.532125"
+      "last_updated": "2026-12-06T10:08:09.193402"
     },
     {
       "paper_id": "Allegro-0",
@@ -422,7 +422,7 @@
         "arXiv": "https://doi.org/10.48550/arXiv.2204.05249",
         "GitHub": "https://github.com/mir-group/allegro"
       },
-      "cited_by_count": 1184,
+      "cited_by_count": 1213,
       "citation_history": [
         {
           "year": 2022,
@@ -434,7 +434,7 @@
         },
         {
           "year": 2024,
-          "citations": 223
+          "citations": 224
         },
         {
           "year": 2025,
@@ -442,66 +442,10 @@
         },
         {
           "year": 2026,
-          "citations": 519
+          "citations": 547
         }
       ],
-      "last_updated": "2026-11-29T10:04:49.356432"
-    },
-    {
-      "paper_id": "dpgen-0",
-      "project_id": "dpgen",
-      "doi": "https://doi.org/10.1016/j.cpc.2020.107206",
-      "openalex_id": "https://openalex.org/W3006005697",
-      "title": "DP-GEN: A concurrent learning platform for the generation of reliable deep learning based potential energy models",
-      "authors": [
-        "Yuzhi Zhang",
-        "Haidi Wang",
-        "Weijie Chen",
-        "Jinzhe Zeng",
-        "Linfeng Zhang",
-        "Han Wang",
-        "E Weinan"
-      ],
-      "publication_year": 2020,
-      "venue": "Computer Physics Communications",
-      "community": "DeepModeling",
-      "category": "extension",
-      "links": {
-        "arXiv": "https://arxiv.org/abs/1910.12690",
-        "GitHub": "https://github.com/deepmodeling/dpgen"
-      },
-      "cited_by_count": 1166,
-      "citation_history": [
-        {
-          "year": 2020,
-          "citations": 14
-        },
-        {
-          "year": 2021,
-          "citations": 45
-        },
-        {
-          "year": 2022,
-          "citations": 77
-        },
-        {
-          "year": 2023,
-          "citations": 145
-        },
-        {
-          "year": 2024,
-          "citations": 224
-        },
-        {
-          "year": 2025,
-          "citations": 293
-        },
-        {
-          "year": 2026,
-          "citations": 368
-        }
-      ],
-      "last_updated": "2026-11-29T10:04:57.817728"
+      "last_updated": "2026-12-06T10:07:58.180592"
     },
     {
       "paper_id": "OC20",
@@ -536,7 +480,7 @@
         "arXiv": "https://arxiv.org/abs/2010.09990",
         "Website": "https://fair-chem.github.io/oc20/"
       },
-      "cited_by_count": 1159,
+      "cited_by_count": 1180,
       "citation_history": [
         {
           "year": 2020,
@@ -552,7 +496,7 @@
         },
         {
           "year": 2023,
-          "citations": 144
+          "citations": 145
         },
         {
           "year": 2024,
@@ -560,14 +504,70 @@
         },
         {
           "year": 2025,
-          "citations": 278
+          "citations": 279
         },
         {
           "year": 2026,
-          "citations": 407
+          "citations": 426
         }
       ],
-      "last_updated": "2026-11-29T10:04:56.628806"
+      "last_updated": "2026-12-06T10:08:05.522255"
+    },
+    {
+      "paper_id": "dpgen-0",
+      "project_id": "dpgen",
+      "doi": "https://doi.org/10.1016/j.cpc.2020.107206",
+      "openalex_id": "https://openalex.org/W3006005697",
+      "title": "DP-GEN: A concurrent learning platform for the generation of reliable deep learning based potential energy models",
+      "authors": [
+        "Yuzhi Zhang",
+        "Haidi Wang",
+        "Weijie Chen",
+        "Jinzhe Zeng",
+        "Linfeng Zhang",
+        "Han Wang",
+        "E Weinan"
+      ],
+      "publication_year": 2020,
+      "venue": "Computer Physics Communications",
+      "community": "DeepModeling",
+      "category": "extension",
+      "links": {
+        "arXiv": "https://arxiv.org/abs/1910.12690",
+        "GitHub": "https://github.com/deepmodeling/dpgen"
+      },
+      "cited_by_count": 1175,
+      "citation_history": [
+        {
+          "year": 2020,
+          "citations": 14
+        },
+        {
+          "year": 2021,
+          "citations": 45
+        },
+        {
+          "year": 2022,
+          "citations": 77
+        },
+        {
+          "year": 2023,
+          "citations": 145
+        },
+        {
+          "year": 2024,
+          "citations": 224
+        },
+        {
+          "year": 2025,
+          "citations": 294
+        },
+        {
+          "year": 2026,
+          "citations": 376
+        }
+      ],
+      "last_updated": "2026-12-06T10:08:06.647716"
     },
     {
       "paper_id": "DeepMD-kit-v2",
@@ -632,7 +632,7 @@
         "arXiv": "https://arxiv.org/abs/2304.09409",
         "GitHub": "https://github.com/deepmodeling/deepmd-kit"
       },
-      "cited_by_count": 787,
+      "cited_by_count": 796,
       "citation_history": [
         {
           "year": 2018,
@@ -644,7 +644,7 @@
         },
         {
           "year": 2024,
-          "citations": 157
+          "citations": 158
         },
         {
           "year": 2025,
@@ -652,10 +652,10 @@
         },
         {
           "year": 2026,
-          "citations": 327
+          "citations": 335
         }
       ],
-      "last_updated": "2026-11-29T10:05:03.736388"
+      "last_updated": "2026-12-06T10:08:12.256594"
     },
     {
       "paper_id": "NEP-1",
@@ -681,7 +681,7 @@
         "arXiv": "https://arxiv.org/abs/2107.08119",
         "GitHub": "https://github.com/brucefan1983/GPUMD"
       },
-      "cited_by_count": 685,
+      "cited_by_count": 695,
       "citation_history": [
         {
           "year": 2021,
@@ -705,10 +705,10 @@
         },
         {
           "year": 2026,
-          "citations": 310
+          "citations": 320
         }
       ],
-      "last_updated": "2026-11-29T10:04:49.626072"
+      "last_updated": "2026-12-06T10:07:58.447669"
     },
     {
       "paper_id": "MATTERSIM-0",
@@ -748,22 +748,22 @@
         "arXiv": "https://arxiv.org/abs/2405.04967",
         "Website": "https://github.com/microsoft/mattersim"
       },
-      "cited_by_count": 636,
+      "cited_by_count": 659,
       "citation_history": [
         {
           "year": 2024,
-          "citations": 20
+          "citations": 21
         },
         {
           "year": 2025,
-          "citations": 191
+          "citations": 192
         },
         {
           "year": 2026,
-          "citations": 425
+          "citations": 446
         }
       ],
-      "last_updated": "2026-11-29T10:05:02.940931"
+      "last_updated": "2026-12-06T10:08:11.462623"
     },
     {
       "paper_id": "MACE-1",
@@ -786,7 +786,7 @@
         "arXiv": "https://doi.org/10.48550/arXiv.2206.07697",
         "GitHub": "https://github.com/ACEsuit/mace"
       },
-      "cited_by_count": 613,
+      "cited_by_count": 630,
       "citation_history": [
         {
           "year": 2022,
@@ -798,18 +798,205 @@
         },
         {
           "year": 2024,
-          "citations": 110
+          "citations": 111
         },
         {
           "year": 2025,
-          "citations": 205
+          "citations": 207
         },
         {
           "year": 2026,
-          "citations": 244
+          "citations": 258
         }
       ],
-      "last_updated": "2026-11-29T10:04:48.523573"
+      "last_updated": "2026-12-06T10:07:57.393486"
+    },
+    {
+      "paper_id": "UMA-0",
+      "project_id": "UMA",
+      "doi": "https://doi.org/10.48550/arXiv.2506.23971",
+      "openalex_id": "https://openalex.org/W4416524231",
+      "title": "UMA: A Family of Universal Models for Atoms",
+      "authors": [
+        "Brandon M. Wood",
+        "Misko Dzamba",
+        "Xiang Fu",
+        "Meng Gao",
+        "Muhammed Shuaibi",
+        "Luis Barroso-Luque",
+        "Kareem Abdelmaqsoud",
+        "Vahe Gharakhanyan",
+        "John R. Kitchin",
+        "Daniel Levine",
+        "Kyle Jay Michel",
+        "Anuroop Sriram",
+        "Taco Cohen",
+        "Abhishek Das",
+        "Sushree Sahoo",
+        "Ammar Rizvi",
+        "Zachary W. Ulissi",
+        "C. Lawrence Zitnick"
+      ],
+      "publication_year": 2025,
+      "venue": "neural information processing systems",
+      "community": "Meta FAIR",
+      "category": "architecture",
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2506.23971",
+        "Website": "https://fair-chem.github.io/uma/"
+      },
+      "cited_by_count": 625,
+      "citation_history": [
+        {
+          "year": 2025,
+          "citations": 62
+        },
+        {
+          "year": 2026,
+          "citations": 563
+        }
+      ],
+      "last_updated": "2026-12-06T10:08:03.244462"
+    },
+    {
+      "paper_id": "UMA-0",
+      "project_id": "UMA",
+      "doi": "https://doi.org/10.48550/arXiv.2506.23971",
+      "openalex_id": "https://openalex.org/W4416524231",
+      "title": "UMA: A Family of Universal Models for Atoms",
+      "authors": [
+        "Brandon M. Wood",
+        "Misko Dzamba",
+        "Xiang Fu",
+        "Meng Gao",
+        "Muhammed Shuaibi",
+        "Luis Barroso-Luque",
+        "Kareem Abdelmaqsoud",
+        "Vahe Gharakhanyan",
+        "John R. Kitchin",
+        "Daniel Levine",
+        "Kyle Jay Michel",
+        "Anuroop Sriram",
+        "Taco Cohen",
+        "Abhishek Das",
+        "Sushree Sahoo",
+        "Ammar Rizvi",
+        "Zachary W. Ulissi",
+        "C. Lawrence Zitnick"
+      ],
+      "publication_year": 2025,
+      "venue": "neural information processing systems",
+      "community": "Meta FAIR",
+      "category": "foundation_model",
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2506.23971",
+        "Website": "https://fair-chem.github.io/uma/"
+      },
+      "cited_by_count": 625,
+      "citation_history": [
+        {
+          "year": 2025,
+          "citations": 62
+        },
+        {
+          "year": 2026,
+          "citations": 563
+        }
+      ],
+      "last_updated": "2026-12-06T10:08:11.212393"
+    },
+    {
+      "paper_id": "OMat24",
+      "project_id": "OMat",
+      "doi": "https://doi.org/10.48550/arXiv.2410.12771",
+      "openalex_id": "https://openalex.org/W7163178478",
+      "title": "Open Materials 2024 (OMat24) Inorganic Materials Dataset and Models",
+      "authors": [
+        "Luis Barroso-Luque",
+        "Muhammed Shuaibi",
+        "Xiang Fu",
+        "Brandon M. Wood",
+        "Misko Dzamba",
+        "Meng GAO",
+        "Ammar Rizvi",
+        "Matt Uyttendaele",
+        "C. Lawrence Zitnick",
+        "Zachary W. Ulissi"
+      ],
+      "publication_year": 2026,
+      "venue": "Nature Computational Science",
+      "community": "meta",
+      "category": "dataset",
+      "links": {
+        "arXiv": "https://doi.org/10.48550/arXiv.2410.12771",
+        "HuggingFace": "https://huggingface.co/datasets/facebook/OMAT24"
+      },
+      "cited_by_count": 619,
+      "citation_history": [
+        {
+          "year": 2024,
+          "citations": 5
+        },
+        {
+          "year": 2025,
+          "citations": 172
+        },
+        {
+          "year": 2026,
+          "citations": 442
+        }
+      ],
+      "last_updated": "2026-12-06T10:08:04.182800"
+    },
+    {
+      "paper_id": "MACE-0",
+      "project_id": "MACE",
+      "doi": "https://doi.org/10.48550/arXiv.2205.06643",
+      "openalex_id": "https://openalex.org/W4406405186",
+      "title": "The Design Space of E(3)-Equivariant Atom-Centered Interatomic Potentials",
+      "authors": [
+        "Ilyes Batatia",
+        "Simon Batzner",
+        "Dávid Péter Kovács",
+        "Albert Musaelian",
+        "Gregor N. C. Simm",
+        "Ralf Drautz",
+        "Christoph Ortner",
+        "Boris Kozinsky",
+        "Gábor Cśanyi"
+      ],
+      "publication_year": 2025,
+      "venue": "Nature Machine Intelligence",
+      "community": "MACE",
+      "category": "architecture",
+      "links": {
+        "arXiv": "https://doi.org/10.48550/arXiv.2205.06643",
+        "GitHub": "https://github.com/ACEsuit/mace"
+      },
+      "cited_by_count": 611,
+      "citation_history": [
+        {
+          "year": 2022,
+          "citations": 14
+        },
+        {
+          "year": 2023,
+          "citations": 37
+        },
+        {
+          "year": 2024,
+          "citations": 56
+        },
+        {
+          "year": 2025,
+          "citations": 162
+        },
+        {
+          "year": 2026,
+          "citations": 342
+        }
+      ],
+      "last_updated": "2026-12-06T10:07:56.987815"
     },
     {
       "paper_id": "NEP-3",
@@ -847,15 +1034,15 @@
         "arXiv": "https://arxiv.org/abs/2205.10046",
         "GitHub": "https://github.com/brucefan1983/GPUMD"
       },
-      "cited_by_count": 597,
+      "cited_by_count": 606,
       "citation_history": [
         {
           "year": 2022,
-          "citations": 7
+          "citations": 6
         },
         {
           "year": 2023,
-          "citations": 45
+          "citations": 46
         },
         {
           "year": 2024,
@@ -867,10 +1054,10 @@
         },
         {
           "year": 2026,
-          "citations": 280
+          "citations": 289
         }
       ],
-      "last_updated": "2026-11-29T10:04:50.157448"
+      "last_updated": "2026-12-06T10:07:58.979059"
     },
     {
       "paper_id": "GPUMD-1.0",
@@ -908,15 +1095,15 @@
         "arXiv": "https://arxiv.org/abs/2205.10046",
         "GitHub": "https://github.com/brucefan1983/GPUMD"
       },
-      "cited_by_count": 597,
+      "cited_by_count": 606,
       "citation_history": [
         {
           "year": 2022,
-          "citations": 7
+          "citations": 6
         },
         {
           "year": 2023,
-          "citations": 45
+          "citations": 46
         },
         {
           "year": 2024,
@@ -928,197 +1115,10 @@
         },
         {
           "year": 2026,
-          "citations": 280
+          "citations": 289
         }
       ],
-      "last_updated": "2026-11-29T10:05:04.311692"
-    },
-    {
-      "paper_id": "UMA-0",
-      "project_id": "UMA",
-      "doi": "https://doi.org/10.48550/arXiv.2506.23971",
-      "openalex_id": "https://openalex.org/W4416524231",
-      "title": "UMA: A Family of Universal Models for Atoms",
-      "authors": [
-        "Brandon M. Wood",
-        "Misko Dzamba",
-        "Xiang Fu",
-        "Meng Gao",
-        "Muhammed Shuaibi",
-        "Luis Barroso-Luque",
-        "Kareem Abdelmaqsoud",
-        "Vahe Gharakhanyan",
-        "John R. Kitchin",
-        "Daniel Levine",
-        "Kyle Jay Michel",
-        "Anuroop Sriram",
-        "Taco Cohen",
-        "Abhishek Das",
-        "Sushree Sahoo",
-        "Ammar Rizvi",
-        "Zachary W. Ulissi",
-        "C. Lawrence Zitnick"
-      ],
-      "publication_year": 2025,
-      "venue": "neural information processing systems",
-      "community": "Meta FAIR",
-      "category": "architecture",
-      "links": {
-        "arXiv": "https://arxiv.org/abs/2506.23971",
-        "Website": "https://fair-chem.github.io/uma/"
-      },
-      "cited_by_count": 593,
-      "citation_history": [
-        {
-          "year": 2025,
-          "citations": 63
-        },
-        {
-          "year": 2026,
-          "citations": 530
-        }
-      ],
-      "last_updated": "2026-11-29T10:04:54.217817"
-    },
-    {
-      "paper_id": "OMat24",
-      "project_id": "OMat",
-      "doi": "https://doi.org/10.48550/arXiv.2410.12771",
-      "openalex_id": "https://openalex.org/W7163178478",
-      "title": "Open Materials 2024 (OMat24) Inorganic Materials Dataset and Models",
-      "authors": [
-        "Luis Barroso-Luque",
-        "Muhammed Shuaibi",
-        "Xiang Fu",
-        "Brandon M. Wood",
-        "Misko Dzamba",
-        "Meng GAO",
-        "Ammar Rizvi",
-        "Matt Uyttendaele",
-        "C. Lawrence Zitnick",
-        "Zachary W. Ulissi"
-      ],
-      "publication_year": 2026,
-      "venue": "Nature Computational Science",
-      "community": "meta",
-      "category": "dataset",
-      "links": {
-        "arXiv": "https://doi.org/10.48550/arXiv.2410.12771",
-        "HuggingFace": "https://huggingface.co/datasets/facebook/OMAT24"
-      },
-      "cited_by_count": 593,
-      "citation_history": [
-        {
-          "year": 2024,
-          "citations": 5
-        },
-        {
-          "year": 2025,
-          "citations": 172
-        },
-        {
-          "year": 2026,
-          "citations": 416
-        }
-      ],
-      "last_updated": "2026-11-29T10:04:55.275713"
-    },
-    {
-      "paper_id": "UMA-0",
-      "project_id": "UMA",
-      "doi": "https://doi.org/10.48550/arXiv.2506.23971",
-      "openalex_id": "https://openalex.org/W4416524231",
-      "title": "UMA: A Family of Universal Models for Atoms",
-      "authors": [
-        "Brandon M. Wood",
-        "Misko Dzamba",
-        "Xiang Fu",
-        "Meng Gao",
-        "Muhammed Shuaibi",
-        "Luis Barroso-Luque",
-        "Kareem Abdelmaqsoud",
-        "Vahe Gharakhanyan",
-        "John R. Kitchin",
-        "Daniel Levine",
-        "Kyle Jay Michel",
-        "Anuroop Sriram",
-        "Taco Cohen",
-        "Abhishek Das",
-        "Sushree Sahoo",
-        "Ammar Rizvi",
-        "Zachary W. Ulissi",
-        "C. Lawrence Zitnick"
-      ],
-      "publication_year": 2025,
-      "venue": "neural information processing systems",
-      "community": "Meta FAIR",
-      "category": "foundation_model",
-      "links": {
-        "arXiv": "https://arxiv.org/abs/2506.23971",
-        "Website": "https://fair-chem.github.io/uma/"
-      },
-      "cited_by_count": 593,
-      "citation_history": [
-        {
-          "year": 2025,
-          "citations": 63
-        },
-        {
-          "year": 2026,
-          "citations": 530
-        }
-      ],
-      "last_updated": "2026-11-29T10:05:02.665511"
-    },
-    {
-      "paper_id": "MACE-0",
-      "project_id": "MACE",
-      "doi": "https://doi.org/10.48550/arXiv.2205.06643",
-      "openalex_id": "https://openalex.org/W4406405186",
-      "title": "The Design Space of E(3)-Equivariant Atom-Centered Interatomic Potentials",
-      "authors": [
-        "Ilyes Batatia",
-        "Simon Batzner",
-        "Dávid Péter Kovács",
-        "Albert Musaelian",
-        "Gregor N. C. Simm",
-        "Ralf Drautz",
-        "Christoph Ortner",
-        "Boris Kozinsky",
-        "Gábor Cśanyi"
-      ],
-      "publication_year": 2025,
-      "venue": "Nature Machine Intelligence",
-      "community": "MACE",
-      "category": "architecture",
-      "links": {
-        "arXiv": "https://doi.org/10.48550/arXiv.2205.06643",
-        "GitHub": "https://github.com/ACEsuit/mace"
-      },
-      "cited_by_count": 592,
-      "citation_history": [
-        {
-          "year": 2022,
-          "citations": 11
-        },
-        {
-          "year": 2023,
-          "citations": 37
-        },
-        {
-          "year": 2024,
-          "citations": 56
-        },
-        {
-          "year": 2025,
-          "citations": 162
-        },
-        {
-          "year": 2026,
-          "citations": 326
-        }
-      ],
-      "last_updated": "2026-11-29T10:04:48.264111"
+      "last_updated": "2026-12-06T10:08:12.809616"
     },
     {
       "paper_id": "Equiformer-V2",
@@ -1140,7 +1140,7 @@
         "arXiv": "https://arxiv.org/abs/2306.12059",
         "Website": "https://github.com/atomicarchitects/equiformer_v2"
       },
-      "cited_by_count": 526,
+      "cited_by_count": 543,
       "citation_history": [
         {
           "year": 2023,
@@ -1152,14 +1152,14 @@
         },
         {
           "year": 2025,
-          "citations": 171
+          "citations": 172
         },
         {
           "year": 2026,
-          "citations": 273
+          "citations": 289
         }
       ],
-      "last_updated": "2026-11-29T10:04:54.501084"
+      "last_updated": "2026-12-06T10:08:03.502707"
     },
     {
       "paper_id": "OC22",
@@ -1194,7 +1194,7 @@
         "arXiv": "https://arxiv.org/abs/2206.08917",
         "Website": "https://fair-chem.github.io/oc22/"
       },
-      "cited_by_count": 520,
+      "cited_by_count": 527,
       "citation_history": [
         {
           "year": 2022,
@@ -1202,7 +1202,7 @@
         },
         {
           "year": 2023,
-          "citations": 46
+          "citations": 47
         },
         {
           "year": 2024,
@@ -1210,14 +1210,14 @@
         },
         {
           "year": 2025,
-          "citations": 157
+          "citations": 158
         },
         {
           "year": 2026,
-          "citations": 219
+          "citations": 224
         }
       ],
-      "last_updated": "2026-11-29T10:04:56.898591"
+      "last_updated": "2026-12-06T10:08:05.776765"
     },
     {
       "paper_id": "SEVENNET-0",
@@ -1239,7 +1239,7 @@
         "arXiv": "https://arxiv.org/abs/2402.03789",
         "GitHub": "https://github.com/MDIL-SNU/SEVENNet"
       },
-      "cited_by_count": 428,
+      "cited_by_count": 441,
       "citation_history": [
         {
           "year": 2024,
@@ -1247,14 +1247,168 @@
         },
         {
           "year": 2025,
-          "citations": 145
+          "citations": 144
         },
         {
           "year": 2026,
-          "citations": 269
+          "citations": 283
         }
       ],
-      "last_updated": "2026-11-29T10:04:52.858312"
+      "last_updated": "2026-12-06T10:08:01.990766"
+    },
+    {
+      "paper_id": "ORB-v3",
+      "project_id": "ORB",
+      "doi": "https://doi.org/10.48550/arXiv.2504.06231",
+      "openalex_id": "https://openalex.org/W4414791947",
+      "title": "Orb-v3: atomistic simulation at scale",
+      "authors": [
+        "Benjamin Rhodes",
+        "Sander Vandenhaute",
+        "Vaidotas Šimkus",
+        "James Gin",
+        "Jonathan Godwin",
+        "Timothy T. Duignan",
+        "Mark Neumann"
+      ],
+      "publication_year": 2025,
+      "venue": "arXiv",
+      "community": "Orbital Materials",
+      "category": "architecture",
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2504.06231",
+        "GitHub": "https://github.com/orbital-materials/orb-models"
+      },
+      "cited_by_count": 329,
+      "citation_history": [
+        {
+          "year": 2025,
+          "citations": 56
+        },
+        {
+          "year": 2026,
+          "citations": 273
+        }
+      ],
+      "last_updated": "2026-12-06T10:08:01.722127"
+    },
+    {
+      "paper_id": "ORB-v3",
+      "project_id": "ORB",
+      "doi": "https://doi.org/10.48550/arXiv.2504.06231",
+      "openalex_id": "https://openalex.org/W4414791947",
+      "title": "Orb-v3: atomistic simulation at scale",
+      "authors": [
+        "Benjamin Rhodes",
+        "Sander Vandenhaute",
+        "Vaidotas Šimkus",
+        "James Gin",
+        "Jonathan Godwin",
+        "Timothy T. Duignan",
+        "Mark Neumann"
+      ],
+      "publication_year": 2025,
+      "venue": "arXiv",
+      "community": "Orbital Materials",
+      "category": "foundation_model",
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2504.06231",
+        "GitHub": "https://github.com/orbital-materials/orb-models"
+      },
+      "cited_by_count": 329,
+      "citation_history": [
+        {
+          "year": 2025,
+          "citations": 56
+        },
+        {
+          "year": 2026,
+          "citations": 273
+        }
+      ],
+      "last_updated": "2026-12-06T10:08:10.210778"
+    },
+    {
+      "paper_id": "ORB-v2",
+      "project_id": "ORB",
+      "doi": "https://doi.org/10.48550/arXiv.2410.22570",
+      "openalex_id": "https://openalex.org/W4404342379",
+      "title": "Orb: A Fast, Scalable Neural Network Potential",
+      "authors": [
+        "Mark Neumann",
+        "James Gin",
+        "Benjamin Rhodes",
+        "Steven Bennett",
+        "Zhiyi Li",
+        "Hitarth Choubisa",
+        "Arthur Hussey",
+        "Jonathan Godwin"
+      ],
+      "publication_year": 2024,
+      "venue": "arXiv",
+      "community": "Orbital Materials",
+      "category": "architecture",
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2410.22570",
+        "GitHub": "https://github.com/orbital-materials/orb-models"
+      },
+      "cited_by_count": 319,
+      "citation_history": [
+        {
+          "year": 2024,
+          "citations": 4
+        },
+        {
+          "year": 2025,
+          "citations": 100
+        },
+        {
+          "year": 2026,
+          "citations": 215
+        }
+      ],
+      "last_updated": "2026-12-06T10:08:01.452097"
+    },
+    {
+      "paper_id": "ORB-v2",
+      "project_id": "ORB",
+      "doi": "https://doi.org/10.48550/arXiv.2410.22570",
+      "openalex_id": "https://openalex.org/W4404342379",
+      "title": "Orb: A Fast, Scalable Neural Network Potential",
+      "authors": [
+        "Mark Neumann",
+        "James Gin",
+        "Benjamin Rhodes",
+        "Steven Bennett",
+        "Zhiyi Li",
+        "Hitarth Choubisa",
+        "Arthur Hussey",
+        "Jonathan Godwin"
+      ],
+      "publication_year": 2024,
+      "venue": "arXiv",
+      "community": "Orbital Materials",
+      "category": "foundation_model",
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2410.22570",
+        "GitHub": "https://github.com/orbital-materials/orb-models"
+      },
+      "cited_by_count": 319,
+      "citation_history": [
+        {
+          "year": 2024,
+          "citations": 4
+        },
+        {
+          "year": 2025,
+          "citations": 100
+        },
+        {
+          "year": 2026,
+          "citations": 215
+        }
+      ],
+      "last_updated": "2026-12-06T10:08:09.962365"
     },
     {
       "paper_id": "NEP-4",
@@ -1300,7 +1454,7 @@
         "arXiv": "https://arxiv.org/abs/2311.04732",
         "GitHub": "https://github.com/brucefan1983/GPUMD"
       },
-      "cited_by_count": 314,
+      "cited_by_count": 318,
       "citation_history": [
         {
           "year": 2024,
@@ -1312,211 +1466,10 @@
         },
         {
           "year": 2026,
-          "citations": 189
+          "citations": 193
         }
       ],
-      "last_updated": "2026-11-29T10:04:50.444437"
-    },
-    {
-      "paper_id": "ORB-v3",
-      "project_id": "ORB",
-      "doi": "https://doi.org/10.48550/arXiv.2504.06231",
-      "openalex_id": "https://openalex.org/W4414791947",
-      "title": "Orb-v3: atomistic simulation at scale",
-      "authors": [
-        "Rhodes, Benjamin",
-        "Sander Vandenhaute",
-        "Vaidotas Šimkus",
-        "James Gin",
-        "Godwin, Jonathan",
-        "Timothy T. Duignan",
-        "Neumann, Mark"
-      ],
-      "publication_year": 2025,
-      "venue": "arXiv",
-      "community": "Orbital Materials",
-      "category": "architecture",
-      "links": {
-        "arXiv": "https://arxiv.org/abs/2504.06231",
-        "GitHub": "https://github.com/orbital-materials/orb-models"
-      },
-      "cited_by_count": 314,
-      "citation_history": [
-        {
-          "year": 2025,
-          "citations": 56
-        },
-        {
-          "year": 2026,
-          "citations": 258
-        }
-      ],
-      "last_updated": "2026-11-29T10:04:52.587931"
-    },
-    {
-      "paper_id": "DPLR",
-      "project_id": "DP",
-      "doi": "https://doi.org/10.1063/5.0083669",
-      "openalex_id": "https://openalex.org/W4220834411",
-      "title": "A deep potential model with long-range electrostatic interactions",
-      "authors": [
-        "Linfeng Zhang",
-        "Han Wang",
-        "Maria Carolina Muniz",
-        "Athanassios Z. Panagiotopoulos",
-        "Roberto Car",
-        "E Weinan"
-      ],
-      "publication_year": 2022,
-      "venue": "The Journal of Chemical Physics",
-      "community": "DeepModeling",
-      "category": "extension",
-      "links": {
-        "arXiv": "https://doi.org/10.48550/arXiv.2112.13327",
-        "GitHub": "https://github.com/deepmodeling/deepmd-kit"
-      },
-      "cited_by_count": 314,
-      "citation_history": [
-        {
-          "year": 2022,
-          "citations": 17
-        },
-        {
-          "year": 2023,
-          "citations": 37
-        },
-        {
-          "year": 2024,
-          "citations": 58
-        },
-        {
-          "year": 2025,
-          "citations": 99
-        },
-        {
-          "year": 2026,
-          "citations": 103
-        }
-      ],
-      "last_updated": "2026-11-29T10:04:58.086781"
-    },
-    {
-      "paper_id": "ORB-v3",
-      "project_id": "ORB",
-      "doi": "https://doi.org/10.48550/arXiv.2504.06231",
-      "openalex_id": "https://openalex.org/W4414791947",
-      "title": "Orb-v3: atomistic simulation at scale",
-      "authors": [
-        "Rhodes, Benjamin",
-        "Sander Vandenhaute",
-        "Vaidotas Šimkus",
-        "James Gin",
-        "Godwin, Jonathan",
-        "Timothy T. Duignan",
-        "Neumann, Mark"
-      ],
-      "publication_year": 2025,
-      "venue": "arXiv",
-      "community": "Orbital Materials",
-      "category": "foundation_model",
-      "links": {
-        "arXiv": "https://arxiv.org/abs/2504.06231",
-        "GitHub": "https://github.com/orbital-materials/orb-models"
-      },
-      "cited_by_count": 314,
-      "citation_history": [
-        {
-          "year": 2025,
-          "citations": 56
-        },
-        {
-          "year": 2026,
-          "citations": 258
-        }
-      ],
-      "last_updated": "2026-11-29T10:05:01.618650"
-    },
-    {
-      "paper_id": "ORB-v2",
-      "project_id": "ORB",
-      "doi": "https://doi.org/10.48550/arXiv.2410.22570",
-      "openalex_id": "https://openalex.org/W4404342379",
-      "title": "Orb: A Fast, Scalable Neural Network Potential",
-      "authors": [
-        "Neumann, Mark",
-        "James Gin",
-        "Rhodes, Benjamin",
-        "Bennett, Steven",
-        "Zhiyi Li",
-        "Hitarth Choubisa",
-        "Hussey, Arthur",
-        "Godwin, Jonathan"
-      ],
-      "publication_year": 2024,
-      "venue": "arXiv",
-      "community": "Orbital Materials",
-      "category": "architecture",
-      "links": {
-        "arXiv": "https://arxiv.org/abs/2410.22570",
-        "GitHub": "https://github.com/orbital-materials/orb-models"
-      },
-      "cited_by_count": 312,
-      "citation_history": [
-        {
-          "year": 2024,
-          "citations": 4
-        },
-        {
-          "year": 2025,
-          "citations": 100
-        },
-        {
-          "year": 2026,
-          "citations": 208
-        }
-      ],
-      "last_updated": "2026-11-29T10:04:52.294609"
-    },
-    {
-      "paper_id": "ORB-v2",
-      "project_id": "ORB",
-      "doi": "https://doi.org/10.48550/arXiv.2410.22570",
-      "openalex_id": "https://openalex.org/W4404342379",
-      "title": "Orb: A Fast, Scalable Neural Network Potential",
-      "authors": [
-        "Neumann, Mark",
-        "James Gin",
-        "Rhodes, Benjamin",
-        "Bennett, Steven",
-        "Zhiyi Li",
-        "Hitarth Choubisa",
-        "Hussey, Arthur",
-        "Godwin, Jonathan"
-      ],
-      "publication_year": 2024,
-      "venue": "arXiv",
-      "community": "Orbital Materials",
-      "category": "foundation_model",
-      "links": {
-        "arXiv": "https://arxiv.org/abs/2410.22570",
-        "GitHub": "https://github.com/orbital-materials/orb-models"
-      },
-      "cited_by_count": 312,
-      "citation_history": [
-        {
-          "year": 2024,
-          "citations": 4
-        },
-        {
-          "year": 2025,
-          "citations": 100
-        },
-        {
-          "year": 2026,
-          "citations": 208
-        }
-      ],
-      "last_updated": "2026-11-29T10:05:01.345042"
+      "last_updated": "2026-12-06T10:07:59.251401"
     },
     {
       "paper_id": "DPA2",
@@ -1555,7 +1508,7 @@
         "Fu‐Qiang Gong",
         "Linshuang Zhang",
         "Mengchao Shi",
-        "Fu-Zhi Dai",
+        "Fu‐Zhi Dai",
         "Darrin M. York",
         "Shi Liu",
         "Tong Zhu",
@@ -1577,11 +1530,11 @@
         "arXiv": "https://arxiv.org/abs/2312.15492",
         "GitHub": "https://github.com/deepmodeling/deepmd-kit"
       },
-      "cited_by_count": 305,
+      "cited_by_count": 316,
       "citation_history": [
         {
           "year": 2024,
-          "citations": 27
+          "citations": 28
         },
         {
           "year": 2025,
@@ -1589,73 +1542,57 @@
         },
         {
           "year": 2026,
-          "citations": 155
+          "citations": 165
         }
       ],
-      "last_updated": "2026-11-29T10:04:47.678384"
+      "last_updated": "2026-12-06T10:07:56.457124"
     },
     {
-      "paper_id": "DeepPot-SE",
+      "paper_id": "DPLR",
       "project_id": "DP",
-      "doi": "https://doi.org/10.48550/arXiv.1805.09003",
-      "openalex_id": "https://openalex.org/W2804359235",
-      "title": "End-to-end Symmetry Preserving Inter-atomic Potential Energy Model for Finite and Extended Systems",
+      "doi": "https://doi.org/10.1063/5.0083669",
+      "openalex_id": "https://openalex.org/W4220834411",
+      "title": "A deep potential model with long-range electrostatic interactions",
       "authors": [
         "Linfeng Zhang",
-        "Jiequn Han",
         "Han Wang",
-        "Wissam  Abdo Saidi",
+        "Maria Carolina Muniz",
+        "Athanassios Z. Panagiotopoulos",
         "Roberto Car",
         "E Weinan"
       ],
-      "publication_year": 2018,
-      "venue": "neural information processing systems",
+      "publication_year": 2022,
+      "venue": "The Journal of Chemical Physics",
       "community": "DeepModeling",
-      "category": "architecture",
+      "category": "extension",
       "links": {
-        "arXiv": "https://arxiv.org/abs/1805.09003",
+        "arXiv": "https://doi.org/10.48550/arXiv.2112.13327",
         "GitHub": "https://github.com/deepmodeling/deepmd-kit"
       },
-      "cited_by_count": 304,
+      "cited_by_count": 316,
       "citation_history": [
         {
-          "year": 2018,
-          "citations": 2
-        },
-        {
-          "year": 2019,
-          "citations": 4
-        },
-        {
-          "year": 2020,
-          "citations": 12
-        },
-        {
-          "year": 2021,
-          "citations": 30
-        },
-        {
           "year": 2022,
-          "citations": 37
+          "citations": 17
         },
         {
           "year": 2023,
-          "citations": 49
+          "citations": 37
         },
         {
           "year": 2024,
-          "citations": 45
+          "citations": 58
         },
         {
           "year": 2025,
-          "citations": 59
+          "citations": 100
         },
         {
           "year": 2026,
-          "citations": 66
+          "citations": 104
         }
       ],
-      "last_updated": "2026-11-29T10:04:47.142099"
+      "last_updated": "2026-12-06T10:08:06.901141"
     },
     {
       "paper_id": "Equiformer-V2",
@@ -1680,18 +1617,81 @@
         "arXiv": "https://arxiv.org/abs/2502.12147",
         "GitHub": "https://github.com/facebookresearch/fairchem"
       },
-      "cited_by_count": 300,
+      "cited_by_count": 314,
       "citation_history": [
         {
           "year": 2025,
-          "citations": 75
+          "citations": 77
         },
         {
           "year": 2026,
-          "citations": 225
+          "citations": 237
         }
       ],
-      "last_updated": "2026-11-29T10:04:54.793870"
+      "last_updated": "2026-12-06T10:08:03.751285"
+    },
+    {
+      "paper_id": "DeepPot-SE",
+      "project_id": "DP",
+      "doi": "https://doi.org/10.48550/arXiv.1805.09003",
+      "openalex_id": "https://openalex.org/W2804359235",
+      "title": "End-to-end Symmetry Preserving Inter-atomic Potential Energy Model for Finite and Extended Systems",
+      "authors": [
+        "Linfeng Zhang",
+        "Jiequn Han",
+        "Han Wang",
+        "Wissam  Abdo Saidi",
+        "Roberto Car",
+        "E Weinan"
+      ],
+      "publication_year": 2018,
+      "venue": "neural information processing systems",
+      "community": "DeepModeling",
+      "category": "architecture",
+      "links": {
+        "arXiv": "https://arxiv.org/abs/1805.09003",
+        "GitHub": "https://github.com/deepmodeling/deepmd-kit"
+      },
+      "cited_by_count": 308,
+      "citation_history": [
+        {
+          "year": 2018,
+          "citations": 2
+        },
+        {
+          "year": 2019,
+          "citations": 4
+        },
+        {
+          "year": 2020,
+          "citations": 12
+        },
+        {
+          "year": 2021,
+          "citations": 30
+        },
+        {
+          "year": 2022,
+          "citations": 37
+        },
+        {
+          "year": 2023,
+          "citations": 50
+        },
+        {
+          "year": 2024,
+          "citations": 45
+        },
+        {
+          "year": 2025,
+          "citations": 60
+        },
+        {
+          "year": 2026,
+          "citations": 68
+        }
+      ],
+      "last_updated": "2026-12-06T10:07:55.930647"
     },
     {
       "paper_id": "GRACE-0",
@@ -1712,7 +1712,7 @@
         "arXiv": "https://arxiv.org/abs/2311.16326",
         "GitHub": "https://github.com/ICAMS/grace-tensorpotential"
       },
-      "cited_by_count": 236,
+      "cited_by_count": 244,
       "citation_history": [
         {
           "year": 2024,
@@ -1720,14 +1720,14 @@
         },
         {
           "year": 2025,
-          "citations": 70
+          "citations": 71
         },
         {
           "year": 2026,
-          "citations": 156
+          "citations": 163
         }
       ],
-      "last_updated": "2026-11-29T10:04:53.633716"
+      "last_updated": "2026-12-06T10:08:02.746089"
     },
     {
       "paper_id": "GPUMD-4.0",
@@ -1799,7 +1799,7 @@
       "links": {
         "GitHub": "https://github.com/brucefan1983/GPUMD"
       },
-      "cited_by_count": 229,
+      "cited_by_count": 234,
       "citation_history": [
         {
           "year": 2025,
@@ -1807,10 +1807,10 @@
         },
         {
           "year": 2026,
-          "citations": 201
+          "citations": 206
         }
       ],
-      "last_updated": "2026-11-29T10:05:04.605542"
+      "last_updated": "2026-12-06T10:08:13.081686"
     },
     {
       "paper_id": "MatPES-0",
@@ -1839,18 +1839,18 @@
         "HuggingFace": "https://huggingface.co/datasets/mavrl/matpes",
         "Website": "https://matpes.ai/"
       },
-      "cited_by_count": 218,
+      "cited_by_count": 232,
       "citation_history": [
         {
           "year": 2025,
-          "citations": 39
+          "citations": 40
         },
         {
           "year": 2026,
-          "citations": 179
+          "citations": 192
         }
       ],
-      "last_updated": "2026-11-29T10:04:56.082506"
+      "last_updated": "2026-12-06T10:08:04.972955"
     },
     {
       "paper_id": "PET-MAT-1",
@@ -1877,7 +1877,7 @@
         "arXiv": "https://arxiv.org/abs/2503.14118",
         "GitHub": "https://github.com/lab-cosmo/upet"
       },
-      "cited_by_count": 200,
+      "cited_by_count": 209,
       "citation_history": [
         {
           "year": 2025,
@@ -1885,10 +1885,10 @@
         },
         {
           "year": 2026,
-          "citations": 173
+          "citations": 182
         }
       ],
-      "last_updated": "2026-11-29T10:04:59.765178"
+      "last_updated": "2026-12-06T10:08:08.436665"
     },
     {
       "paper_id": "DPA1",
@@ -1913,7 +1913,7 @@
         "arXiv": "https://doi.org/10.48550/arXiv.2208.08236",
         "GitHub": "https://github.com/deepmodeling/deepmd-kit"
       },
-      "cited_by_count": 197,
+      "cited_by_count": 199,
       "citation_history": [
         {
           "year": 2023,
@@ -1929,10 +1929,44 @@
         },
         {
           "year": 2026,
-          "citations": 79
+          "citations": 81
         }
       ],
-      "last_updated": "2026-11-29T10:04:47.408775"
+      "last_updated": "2026-12-06T10:07:56.190132"
+    },
+    {
+      "paper_id": "LES-0",
+      "project_id": "LES",
+      "doi": "https://doi.org/10.1038/s41524-025-01577-7",
+      "openalex_id": "https://openalex.org/W4408876037",
+      "title": "Latent Ewald summation for machine learning of long-range interactions",
+      "authors": [
+        "Bingqing Cheng"
+      ],
+      "publication_year": 2025,
+      "venue": "npj Computational Materials",
+      "community": "independent",
+      "category": "extension",
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2408.15165",
+        "GitHub": "https://github.com/les-group/les"
+      },
+      "cited_by_count": 191,
+      "citation_history": [
+        {
+          "year": 2024,
+          "citations": 2
+        },
+        {
+          "year": 2025,
+          "citations": 41
+        },
+        {
+          "year": 2026,
+          "citations": 148
+        }
+      ],
+      "last_updated": "2026-12-06T10:08:07.409508"
     },
     {
       "paper_id": "NEP-2",
@@ -1951,7 +1985,7 @@
         "arXiv": "https://arxiv.org/abs/2109.10643",
         "GitHub": "https://github.com/brucefan1983/GPUMD"
       },
-      "cited_by_count": 183,
+      "cited_by_count": 186,
       "citation_history": [
         {
           "year": 2022,
@@ -1971,44 +2005,10 @@
         },
         {
           "year": 2026,
-          "citations": 61
+          "citations": 64
         }
       ],
-      "last_updated": "2026-11-29T10:04:49.892528"
-    },
-    {
-      "paper_id": "LES-0",
-      "project_id": "LES",
-      "doi": "https://doi.org/10.1038/s41524-025-01577-7",
-      "openalex_id": "https://openalex.org/W4408876037",
-      "title": "Latent Ewald summation for machine learning of long-range interactions",
-      "authors": [
-        "Bingqing Cheng"
-      ],
-      "publication_year": 2025,
-      "venue": "npj Computational Materials",
-      "community": "independent",
-      "category": "extension",
-      "links": {
-        "arXiv": "https://arxiv.org/abs/2408.15165",
-        "GitHub": "https://github.com/les-group/les"
-      },
-      "cited_by_count": 181,
-      "citation_history": [
-        {
-          "year": 2024,
-          "citations": 2
-        },
-        {
-          "year": 2025,
-          "citations": 40
-        },
-        {
-          "year": 2026,
-          "citations": 139
-        }
-      ],
-      "last_updated": "2026-11-29T10:04:58.608309"
+      "last_updated": "2026-12-06T10:07:58.718190"
     },
     {
       "paper_id": "DeepMD-kit-v3",
@@ -2073,7 +2073,7 @@
         "arXiv": "https://arxiv.org/abs/2502.19161",
         "GitHub": "https://github.com/deepmodeling/deepmd-kit"
       },
-      "cited_by_count": 178,
+      "cited_by_count": 184,
       "citation_history": [
         {
           "year": 2018,
@@ -2085,10 +2085,10 @@
         },
         {
           "year": 2026,
-          "citations": 142
+          "citations": 148
         }
       ],
-      "last_updated": "2026-11-29T10:05:04.043973"
+      "last_updated": "2026-12-06T10:08:12.534608"
     },
     {
       "paper_id": "SEVENNET-1",
@@ -2113,7 +2113,7 @@
         "arXiv": "https://arxiv.org/abs/2409.07947",
         "GitHub": "https://github.com/MDIL-SNU/SEVENNet"
       },
-      "cited_by_count": 166,
+      "cited_by_count": 170,
       "citation_history": [
         {
           "year": 2024,
@@ -2125,10 +2125,10 @@
         },
         {
           "year": 2026,
-          "citations": 119
+          "citations": 123
         }
       ],
-      "last_updated": "2026-11-29T10:04:53.117138"
+      "last_updated": "2026-12-06T10:08:02.245152"
     },
     {
       "paper_id": "SEVENNET-1",
@@ -2153,7 +2153,7 @@
         "arXiv": "https://arxiv.org/abs/2409.07947",
         "GitHub": "https://github.com/MDIL-SNU/SEVENNet"
       },
-      "cited_by_count": 166,
+      "cited_by_count": 170,
       "citation_history": [
         {
           "year": 2024,
@@ -2165,10 +2165,10 @@
         },
         {
           "year": 2026,
-          "citations": 119
+          "citations": 123
         }
       ],
-      "last_updated": "2026-11-29T10:05:01.872966"
+      "last_updated": "2026-12-06T10:08:10.469153"
     },
     {
       "paper_id": "NEP89-0",
@@ -2205,7 +2205,7 @@
         "arXiv": "https://arxiv.org/abs/2504.21286",
         "GitHub": "https://github.com/brucefan1983/GPUMD"
       },
-      "cited_by_count": 144,
+      "cited_by_count": 150,
       "citation_history": [
         {
           "year": 2025,
@@ -2213,10 +2213,10 @@
         },
         {
           "year": 2026,
-          "citations": 119
+          "citations": 125
         }
       ],
-      "last_updated": "2026-11-29T10:05:01.080886"
+      "last_updated": "2026-12-06T10:08:09.701225"
     },
     {
       "paper_id": "DPA3",
@@ -2248,7 +2248,7 @@
         "arXiv": "https://doi.org/10.48550/arXiv.2506.01686",
         "GitHub": "https://github.com/deepmodeling/deepmd-kit"
       },
-      "cited_by_count": 135,
+      "cited_by_count": 141,
       "citation_history": [
         {
           "year": 2025,
@@ -2256,10 +2256,10 @@
         },
         {
           "year": 2026,
-          "citations": 119
+          "citations": 125
         }
       ],
-      "last_updated": "2026-11-29T10:04:47.944986"
+      "last_updated": "2026-12-06T10:07:56.705764"
     },
     {
       "paper_id": "GRACE-1",
@@ -2280,7 +2280,7 @@
         "arXiv": "https://arxiv.org/abs/2508.17936v1",
         "GitHub": "https://github.com/ICAMS/grace-tensorpotential"
       },
-      "cited_by_count": 121,
+      "cited_by_count": 134,
       "citation_history": [
         {
           "year": 2025,
@@ -2288,10 +2288,76 @@
         },
         {
           "year": 2026,
-          "citations": 115
+          "citations": 128
         }
       ],
-      "last_updated": "2026-11-29T10:04:53.931751"
+      "last_updated": "2026-12-06T10:08:02.994333"
+    },
+    {
+      "paper_id": "GRACE-1",
+      "project_id": "GRACE",
+      "doi": "https://doi.org/10.1038/s41524-026-01979-1",
+      "openalex_id": "https://openalex.org/W7128394095",
+      "title": "Graph atomic cluster expansion for foundational machine learning interatomic potentials",
+      "authors": [
+        "Yury V. Lysogorskiy",
+        "Anton S. Bochkarev",
+        "Ralf Drautz"
+      ],
+      "publication_year": 2026,
+      "venue": "npj Computational Materials",
+      "community": "ICAMS",
+      "category": "foundation_model",
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2508.17936v1",
+        "GitHub": "https://github.com/ICAMS/grace-tensorpotential"
+      },
+      "cited_by_count": 134,
+      "citation_history": [
+        {
+          "year": 2025,
+          "citations": 6
+        },
+        {
+          "year": 2026,
+          "citations": 128
+        }
+      ],
+      "last_updated": "2026-12-06T10:08:10.949632"
+    },
+    {
+      "paper_id": "CACE-0",
+      "project_id": "CACE",
+      "doi": "https://doi.org/10.1038/s41524-024-01332-4",
+      "openalex_id": "https://openalex.org/W4400776655",
+      "title": "Cartesian atomic cluster expansion for machine learning interatomic potentials",
+      "authors": [
+        "Bingqing Cheng"
+      ],
+      "publication_year": 2024,
+      "venue": "npj Computational Materials",
+      "community": "independent",
+      "category": "architecture",
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2402.07472",
+        "GitHub": "https://github.com/BingqingCheng/cace"
+      },
+      "cited_by_count": 124,
+      "citation_history": [
+        {
+          "year": 2024,
+          "citations": 9
+        },
+        {
+          "year": 2025,
+          "citations": 39
+        },
+        {
+          "year": 2026,
+          "citations": 76
+        }
+      ],
+      "last_updated": "2026-12-06T10:07:59.512702"
     },
     {
       "paper_id": "DPRc",
@@ -2339,73 +2405,7 @@
           "citations": 28
         }
       ],
-      "last_updated": "2026-11-29T10:04:58.339030"
-    },
-    {
-      "paper_id": "GRACE-1",
-      "project_id": "GRACE",
-      "doi": "https://doi.org/10.1038/s41524-026-01979-1",
-      "openalex_id": "https://openalex.org/W7128394095",
-      "title": "Graph atomic cluster expansion for foundational machine learning interatomic potentials",
-      "authors": [
-        "Yury V. Lysogorskiy",
-        "Anton S. Bochkarev",
-        "Ralf Drautz"
-      ],
-      "publication_year": 2026,
-      "venue": "npj Computational Materials",
-      "community": "ICAMS",
-      "category": "foundation_model",
-      "links": {
-        "arXiv": "https://arxiv.org/abs/2508.17936v1",
-        "GitHub": "https://github.com/ICAMS/grace-tensorpotential"
-      },
-      "cited_by_count": 121,
-      "citation_history": [
-        {
-          "year": 2025,
-          "citations": 6
-        },
-        {
-          "year": 2026,
-          "citations": 115
-        }
-      ],
-      "last_updated": "2026-11-29T10:05:02.401364"
-    },
-    {
-      "paper_id": "CACE-0",
-      "project_id": "CACE",
-      "doi": "https://doi.org/10.1038/s41524-024-01332-4",
-      "openalex_id": "https://openalex.org/W4400776655",
-      "title": "Cartesian atomic cluster expansion for machine learning interatomic potentials",
-      "authors": [
-        "Bingqing Cheng"
-      ],
-      "publication_year": 2024,
-      "venue": "npj Computational Materials",
-      "community": "independent",
-      "category": "architecture",
-      "links": {
-        "arXiv": "https://arxiv.org/abs/2402.07472",
-        "GitHub": "https://github.com/BingqingCheng/cace"
-      },
-      "cited_by_count": 119,
-      "citation_history": [
-        {
-          "year": 2024,
-          "citations": 9
-        },
-        {
-          "year": 2025,
-          "citations": 39
-        },
-        {
-          "year": 2026,
-          "citations": 71
-        }
-      ],
-      "last_updated": "2026-11-29T10:04:50.701249"
+      "last_updated": "2026-12-06T10:08:07.153667"
     },
     {
       "paper_id": "Nequip-1",
@@ -2437,7 +2437,7 @@
         "arXiv": "https://doi.org/10.48550/arXiv.2504.16068",
         "GitHub": "https://github.com/mir-group/nequip"
       },
-      "cited_by_count": 101,
+      "cited_by_count": 106,
       "citation_history": [
         {
           "year": 2025,
@@ -2445,10 +2445,10 @@
         },
         {
           "year": 2026,
-          "citations": 89
+          "citations": 94
         }
       ],
-      "last_updated": "2026-11-29T10:04:49.086674"
+      "last_updated": "2026-12-06T10:07:57.919098"
     },
     {
       "paper_id": "LES-1",
@@ -2470,7 +2470,7 @@
         "arXiv": "https://arxiv.org/abs/2412.15455",
         "GitHub": "https://github.com/ChengUCB/les"
       },
-      "cited_by_count": 95,
+      "cited_by_count": 101,
       "citation_history": [
         {
           "year": 2025,
@@ -2478,10 +2478,10 @@
         },
         {
           "year": 2026,
-          "citations": 79
+          "citations": 85
         }
       ],
-      "last_updated": "2026-11-29T10:04:58.880080"
+      "last_updated": "2026-12-06T10:08:07.658060"
     },
     {
       "paper_id": "SEVENNET-2",
@@ -2498,7 +2498,7 @@
         "Jisu Kim",
         "Hyejin Jeon",
         "Suyeon Ju",
-        "DeokGi Hong",
+        "Deokgi Hong",
         "Seung Yul Lee",
         "Saerom Choi",
         "Yongdeok Kim",
@@ -2513,14 +2513,14 @@
         "arXiv": "https://arxiv.org/abs/2510.11241",
         "GitHub": "https://github.com/MDIL-SNU/SEVENNet"
       },
-      "cited_by_count": 85,
+      "cited_by_count": 88,
       "citation_history": [
         {
           "year": 2026,
-          "citations": 85
+          "citations": 88
         }
       ],
-      "last_updated": "2026-11-29T10:04:53.376132"
+      "last_updated": "2026-12-06T10:08:02.500100"
     },
     {
       "paper_id": "SEVENNET-2",
@@ -2537,7 +2537,7 @@
         "Jisu Kim",
         "Hyejin Jeon",
         "Suyeon Ju",
-        "DeokGi Hong",
+        "Deokgi Hong",
         "Seung Yul Lee",
         "Saerom Choi",
         "Yongdeok Kim",
@@ -2552,14 +2552,50 @@
         "arXiv": "https://arxiv.org/abs/2510.11241",
         "GitHub": "https://github.com/MDIL-SNU/SEVENNet"
       },
-      "cited_by_count": 85,
+      "cited_by_count": 88,
       "citation_history": [
         {
           "year": 2026,
-          "citations": 85
+          "citations": 88
         }
       ],
-      "last_updated": "2026-11-29T10:05:02.130996"
+      "last_updated": "2026-12-06T10:08:10.711070"
+    },
+    {
+      "paper_id": "LES-3",
+      "project_id": "LES",
+      "doi": "https://doi.org/10.1021/acs.jctc.5c01400",
+      "openalex_id": "https://openalex.org/W4417191530",
+      "title": "A universal augmentation framework for long-range electrostatics in machine learning interatomic potentials",
+      "authors": [
+        "Dong-Jin Kim",
+        "Xiaoyu Wang",
+        "Santiago Vargas",
+        "Peichen Zhong",
+        "Daniel S. King",
+        "Théo Jaffrelot Inizan",
+        "Bingqing Cheng"
+      ],
+      "publication_year": 2025,
+      "venue": "Journal of Chemical Theory and Computation",
+      "community": "independent",
+      "category": "extension",
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2507.14302",
+        "GitHub": "https://github.com/ChengUCB/les"
+      },
+      "cited_by_count": 83,
+      "citation_history": [
+        {
+          "year": 2025,
+          "citations": 6
+        },
+        {
+          "year": 2026,
+          "citations": 77
+        }
+      ],
+      "last_updated": "2026-12-06T10:08:08.189778"
     },
     {
       "paper_id": "OMC25",
@@ -2596,7 +2632,7 @@
         "arXiv": "https://arxiv.org/abs/2508.02651",
         "Website": "https://fair-chem.github.io/omc25/"
       },
-      "cited_by_count": 77,
+      "cited_by_count": 79,
       "citation_history": [
         {
           "year": 2025,
@@ -2604,46 +2640,10 @@
         },
         {
           "year": 2026,
-          "citations": 66
+          "citations": 68
         }
       ],
-      "last_updated": "2026-11-29T10:04:56.356959"
-    },
-    {
-      "paper_id": "LES-3",
-      "project_id": "LES",
-      "doi": "https://doi.org/10.1021/acs.jctc.5c01400",
-      "openalex_id": "https://openalex.org/W4417191530",
-      "title": "A universal augmentation framework for long-range electrostatics in machine learning interatomic potentials",
-      "authors": [
-        "Dong-Jin Kim",
-        "Xiaoyu Wang",
-        "Santiago Vargas",
-        "Peichen Zhong",
-        "Daniel S. King",
-        "Théo Jaffrelot Inizan",
-        "Bingqing Cheng"
-      ],
-      "publication_year": 2025,
-      "venue": "Journal of Chemical Theory and Computation",
-      "community": "independent",
-      "category": "extension",
-      "links": {
-        "arXiv": "https://arxiv.org/abs/2507.14302",
-        "GitHub": "https://github.com/ChengUCB/les"
-      },
-      "cited_by_count": 76,
-      "citation_history": [
-        {
-          "year": 2025,
-          "citations": 6
-        },
-        {
-          "year": 2026,
-          "citations": 70
-        }
-      ],
-      "last_updated": "2026-11-29T10:04:59.472482"
+      "last_updated": "2026-12-06T10:08:05.261705"
     },
     {
       "paper_id": "MatGL-0",
@@ -2673,7 +2673,7 @@
         "arXiv": "https://arxiv.org/abs/2503.03837",
         "GitHub": "https://github.com/materialyzeai/matgl"
       },
-      "cited_by_count": 62,
+      "cited_by_count": 68,
       "citation_history": [
         {
           "year": 2024,
@@ -2685,10 +2685,10 @@
         },
         {
           "year": 2026,
-          "citations": 55
+          "citations": 61
         }
       ],
-      "last_updated": "2026-11-29T10:05:03.216989"
+      "last_updated": "2026-12-06T10:08:11.707708"
     },
     {
       "paper_id": "LES-2",
@@ -2710,7 +2710,7 @@
         "arXiv": "https://arxiv.org/abs/2504.05169",
         "GitHub": "https://github.com/ChengUCB/les"
       },
-      "cited_by_count": 58,
+      "cited_by_count": 60,
       "citation_history": [
         {
           "year": 2025,
@@ -2718,10 +2718,10 @@
         },
         {
           "year": 2026,
-          "citations": 48
+          "citations": 50
         }
       ],
-      "last_updated": "2026-11-29T10:04:59.134959"
+      "last_updated": "2026-12-06T10:08:07.913488"
     },
     {
       "paper_id": "UPET-0",
@@ -2744,14 +2744,14 @@
         "arXiv": "https://doi.org/10.48550/arXiv.2601.16195",
         "GitHub": "https://github.com/lab-cosmo/upet"
       },
-      "cited_by_count": 56,
+      "cited_by_count": 57,
       "citation_history": [
         {
           "year": 2026,
-          "citations": 56
+          "citations": 57
         }
       ],
-      "last_updated": "2026-11-29T10:04:50.967124"
+      "last_updated": "2026-12-06T10:08:00.119639"
     },
     {
       "paper_id": "OC25",
@@ -2766,7 +2766,7 @@
         "Daniel S. Levine",
         "Zachary W. Ulissi",
         "C. Lawrence Zitnick",
-        "Takemura, Wayu",
+        "Wayu Takemura",
         "Joseph A. Gauthier",
         "Nitish Govindarajan",
         "Muhammed Shuaibi"
@@ -2779,7 +2779,7 @@
         "arXiv": "https://arxiv.org/abs/2509.17862",
         "Website": "https://fair-chem.github.io/oc25/"
       },
-      "cited_by_count": 47,
+      "cited_by_count": 48,
       "citation_history": [
         {
           "year": 2025,
@@ -2787,10 +2787,10 @@
         },
         {
           "year": 2026,
-          "citations": 42
+          "citations": 43
         }
       ],
-      "last_updated": "2026-11-29T10:04:57.217377"
+      "last_updated": "2026-12-06T10:08:06.101369"
     },
     {
       "paper_id": "MAD-1",
@@ -2825,7 +2825,7 @@
           "citations": 41
         }
       ],
-      "last_updated": "2026-11-29T10:04:55.531602"
+      "last_updated": "2026-12-06T10:08:04.429307"
     },
     {
       "paper_id": "PET-0",
@@ -2864,7 +2864,7 @@
           "citations": 11
         }
       ],
-      "last_updated": "2026-11-29T10:04:51.235966"
+      "last_updated": "2026-12-06T10:08:00.361671"
     },
     {
       "paper_id": "MAD-1.5",
@@ -2876,7 +2876,7 @@
         "Cesare Malosso",
         "Filippo Bigi",
         "Paolo Pegolo",
-        "Joseph William Abbott",
+        "Joseph W. Abbott",
         "Philip R. Loche",
         "Mariana Rossi",
         "Tiago J. Goncalves",
@@ -2903,7 +2903,7 @@
           "citations": 29
         }
       ],
-      "last_updated": "2026-11-29T10:04:55.794230"
+      "last_updated": "2026-12-06T10:08:04.710590"
     },
     {
       "paper_id": "PET-MAT-1.5",
@@ -2915,7 +2915,7 @@
         "Cesare Malosso",
         "Filippo Bigi",
         "Paolo Pegolo",
-        "Joseph William Abbott",
+        "Joseph W. Abbott",
         "Philip R. Loche",
         "Mariana Rossi",
         "Tiago J. Goncalves",
@@ -2942,7 +2942,7 @@
           "citations": 29
         }
       ],
-      "last_updated": "2026-11-29T10:05:00.023889"
+      "last_updated": "2026-12-06T10:08:08.694412"
     },
     {
       "paper_id": "dpdata-0",
@@ -3005,7 +3005,7 @@
           "citations": 18
         }
       ],
-      "last_updated": "2026-11-29T10:04:57.473329"
+      "last_updated": "2026-12-06T10:08:06.372430"
     },
     {
       "paper_id": "QET-0",
@@ -3036,7 +3036,7 @@
           "citations": 13
         }
       ],
-      "last_updated": "2026-11-29T10:04:52.043905"
+      "last_updated": "2026-12-06T10:08:01.189187"
     },
     {
       "paper_id": "QET-0",
@@ -3067,7 +3067,7 @@
           "citations": 13
         }
       ],
-      "last_updated": "2026-11-29T10:05:00.800794"
+      "last_updated": "2026-12-06T10:08:09.433628"
     },
     {
       "paper_id": "OMol25",

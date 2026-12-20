@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "generated_at": "2026-12-13T15:47:59.171501",
+    "generated_at": "2026-12-20T07:49:23.578069",
     "total_papers": 65,
-    "fetched": 64,
-    "cached": 0,
+    "fetched": 0,
+    "cached": 64,
     "failed_dois": [
       "10.48550/arXiv.2505.08762"
     ]
@@ -267,7 +267,7 @@
           "citations": 1020
         }
       ],
-      "last_updated": "2026-12-13T15:47:36.455972"
+      "last_updated": "2026-12-13T15:47:51.060054"
     },
     {
       "paper_id": "CHGNET-0",
@@ -354,7 +354,7 @@
           "citations": 779
         }
       ],
-      "last_updated": "2026-12-13T15:47:36.909774"
+      "last_updated": "2026-12-13T15:47:51.487897"
     },
     {
       "paper_id": "M3GNET-0",
@@ -810,7 +810,7 @@
           "citations": 586
         }
       ],
-      "last_updated": "2026-12-13T15:47:40.967785"
+      "last_updated": "2026-12-13T15:47:55.105430"
     },
     {
       "paper_id": "UMA-0",
@@ -999,7 +999,7 @@
       "last_updated": "2026-12-13T15:47:29.510697"
     },
     {
-      "paper_id": "NEP-3",
+      "paper_id": "GPUMD-1.0",
       "project_id": "NEP",
       "doi": "https://doi.org/10.1063/5.0106617",
       "openalex_id": "https://openalex.org/W4281385937",
@@ -1057,7 +1057,7 @@
           "citations": 296
         }
       ],
-      "last_updated": "2026-12-13T15:47:32.939047"
+      "last_updated": "2026-12-13T15:47:58.430519"
     },
     {
       "paper_id": "GPUMD-1.0",
@@ -1290,7 +1290,7 @@
           "citations": 285
         }
       ],
-      "last_updated": "2026-12-13T15:47:38.325660"
+      "last_updated": "2026-12-13T15:47:53.302229"
     },
     {
       "paper_id": "ORB-v3",
@@ -1504,7 +1504,7 @@
           "citations": 217
         }
       ],
-      "last_updated": "2026-12-13T15:47:37.879202"
+      "last_updated": "2026-12-13T15:47:52.802796"
     },
     {
       "paper_id": "ORB-v2",
@@ -2128,7 +2128,7 @@
           "citations": 125
         }
       ],
-      "last_updated": "2026-12-13T15:47:39.265190"
+      "last_updated": "2026-12-13T15:47:53.727166"
     },
     {
       "paper_id": "SEVENNET-1",
@@ -2291,7 +2291,7 @@
           "citations": 134
         }
       ],
-      "last_updated": "2026-12-13T15:47:40.512537"
+      "last_updated": "2026-12-13T15:47:54.633417"
     },
     {
       "paper_id": "GRACE-1",
@@ -2559,7 +2559,7 @@
           "citations": 91
         }
       ],
-      "last_updated": "2026-12-13T15:47:39.708609"
+      "last_updated": "2026-12-13T15:47:54.171638"
     },
     {
       "paper_id": "SEVENNET-2",
@@ -2867,7 +2867,7 @@
       "last_updated": "2026-12-13T15:47:42.987841"
     },
     {
-      "paper_id": "MAD-1.5",
+      "paper_id": "PET-MAT-1.5",
       "project_id": "MAD",
       "doi": "https://doi.org/10.48550/arXiv.2603.02089",
       "openalex_id": "https://openalex.org/W7133353006",
@@ -2899,7 +2899,7 @@
           "citations": 33
         }
       ],
-      "last_updated": "2026-12-13T15:47:43.439942"
+      "last_updated": "2026-12-13T15:47:50.584188"
     },
     {
       "paper_id": "PET-MAT-1.5",
@@ -3028,7 +3028,7 @@
           "citations": 13
         }
       ],
-      "last_updated": "2026-12-13T15:47:37.415340"
+      "last_updated": "2026-12-13T15:47:51.869278"
     },
     {
       "paper_id": "QET-0",
